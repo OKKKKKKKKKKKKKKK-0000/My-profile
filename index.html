@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Digital Profile</title>
+    <style>
+        @font-face {
+         font-family: 'OCRAExtended';
+        src: url('fonts/OCRAEXT.TTF') format('truetype');
+         font-weight: normal;
+        font-style: normal;
+        }
+            
+        body{
+            font-family: 'OCRAExtended', monospace;
+            background-image: url('https://i.pinimg.com/originals/bd/5a/40/bd5a4058dd351f2f4a35a4c37ef2bf07.gif');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .profile-card {
+            background-color: rgba(0, 0, 0, 0.534);
+            display: block;
+            padding: 30px; 
+            margin: 20px;
+            width: 350px;
+            text-align: center;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+            transition: background-color 0.3s ease;
+        }
+
+        .profile-card:hover {
+            background-color: rgba(0, 0, 0, 0.65);
+            box-shadow: 0 0 20px rgba(209, 217, 230, 0.4);
+        }
+
+        .profile-pic{
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #ff0000;
+            display: block;
+            margin: 0 auto 15px auto; 
+        }
+
+        .profile-pic:hover {
+            background-color: rgba(0, 0, 0, 0.65);
+            box-shadow: 0 0 20px rgba(209, 217, 230, 0.4);
+        }
+
+        ul {
+            list-style-position: outside;
+            margin-left: 15px;
+            padding-left: 10px;
+        }
+
+        h1 {
+            color: #ff0000;
+            margin-bottom: 5px;
+        }
+
+        h2, h3 {
+            color: #ffffff;
+            margin-top: 15px;
+        }
+
+        p {
+            color: #ff0000;
+            line-height: 1.5;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        ul li {
+            background-color: lch(0, 0, 0, 0.65%);
+            margin: 6px 0;
+            padding: 8px;
+            border-radius: 8px;
+            transition: background-color 0.3s ease;
+        }
+
+        ul li:hover {
+            background-color: #404040;
+        }
+
+        a {
+            color: #ff0000;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="profile-card" style="color: rgb(255, 255, 255);">
+        <h1>MISSING PERSON</h1>
+        <img src="Untitled421~2.png" alt="Profile of Kate" class="profile-pic">
+        <h3>Name: Elledan Etak A. Asohcid</h3>
+        <h3>Age: 18</h3>
+        <h3>Occupation: Unemployed</h3>
+        <p>Last seen on 13/13/1977 at Rizal St, Guimbal, Iloilo city.</p>
+        
+        <h2>Most Distinguishable Features:</h2>
+        <ul>
+            <li>Frekles</li>
+            <li>Tired brown eyes</li>
+            <li>Tan skin</li>
+            <li>Short hair</li>
+        </ul>
+
+        <h3>Contact:</h3>
+        <p>Email: <a href="mailto:rookworkshyart002@gmail.com">rookworkshyart002@gmail.com</a></p>
+    </div>
+</body>
+</html>
